@@ -88,8 +88,8 @@
   var q = encodeURIComponent(S.address);
   var ext = ' target="_blank" rel="noopener"';
   $('#ftr').outerHTML = '<footer class="ftr"><div class="wrap"><div class="cols">' +
-    '<div><div class="logo"><img src="assets/logo-white.png" alt="' + esc(S.name) + '"></div><p>Penyedia solusi kimia industri: cold galvanize, coating, chemical maintenance, water treatment, dan FRP.</p><p style="margin-top:12px">' + esc(S.hours) + '<br>' + esc(S.hoursWeekend) + '</p>' +
-    '<h4 style="margin-top:24px">Kontak</h4><div class="clist"><a href="tel:' + esc(S.phone.replace(/\s/g, '')) + '">' + esc(S.phone) + '</a><a href="mailto:' + esc(S.email) + '">' + esc(S.email) + '</a><a href="' + wa() + '"' + ext + '>WhatsApp</a><a href="' + esc(S.facebook) + '"' + ext + '>Facebook</a><a href="' + esc(S.tiktok) + '"' + ext + '>TikTok</a></div></div>' +
+    '<div><div class="logo"><img src="assets/logo-white.png" alt="' + esc(S.name) + '"></div><p>Penyedia solusi kimia industri: cold galvanize, coating, chemical maintenance, water treatment, dan FRP.</p><p class="hours">' + esc(S.hours) + '<br>' + esc(S.hoursWeekend) + '</p></div>' +
+    '<div><h4>Kontak</h4><div class="clist"><a href="tel:' + esc(S.phone.replace(/\s/g, '')) + '">' + esc(S.phone) + '</a><a href="mailto:' + esc(S.email) + '">' + esc(S.email) + '</a><a href="' + wa() + '"' + ext + '>WhatsApp</a><a href="' + esc(S.facebook) + '"' + ext + '>Facebook</a><a href="' + esc(S.tiktok) + '"' + ext + '>TikTok</a></div></div>' +
     '<div><h4>Lokasi</h4><div class="map"><iframe title="Peta lokasi Karmand" loading="lazy" src="https://www.google.com/maps?q=' + q + '&output=embed"></iframe></div><p>' + esc(S.address) + '</p></div>' +
     '</div><div class="copy"><span>&copy; 2026 ' + esc(S.name) + '</span><span>' + esc(S.domain) + ' &middot; mockup, foto dan dokumen masih placeholder</span></div></div></footer>';
 
