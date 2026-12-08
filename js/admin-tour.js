@@ -345,8 +345,10 @@
 
     window.KMAdminTour = { start: startTour, end: endTour };
 
-    document.addEventListener('DOMContentLoaded', function () {
-        var btn = document.getElementById('btnStartTour');
-        if (btn) btn.addEventListener('click', startTour);
+    document.addEventListener('click', function (e) {
+        if (e.target && e.target.closest && e.target.closest('#btnStartTour')) {
+            e.preventDefault();
+            startTour();
+        }
     });
 })();

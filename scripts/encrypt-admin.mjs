@@ -71,7 +71,7 @@ const lockedAdminIndex = `<!DOCTYPE html>
 <html lang="id"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <title>Admin Panel | PT Karmand Mitra Andalan</title>
-<link rel="stylesheet" href="../css/theme.css"><link rel="stylesheet" href="../css/admin.css">
+<link rel="stylesheet" href="../css/theme.css"><link rel="stylesheet" href="../css/admin.css"><link rel="stylesheet" href="../css/admin-tour.css">
 </head><body>
 <div id="vault-root"></div>
 <script src="../js/data.js"></script>
@@ -90,6 +90,9 @@ const lockedAdminIndex = `<!DOCTYPE html>
     var s = document.createElement('script');
     s.textContent = payload.js;
     document.body.appendChild(s);
+    var t = document.createElement('script');
+    t.src = '../js/admin-tour.js';
+    document.body.appendChild(t);
   } catch (e) {
     try { sessionStorage.removeItem('km_mockup_admin_vault'); } catch (_) {}
     location.replace('login.html');
