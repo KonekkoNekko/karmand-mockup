@@ -159,7 +159,9 @@
     var heroProd = ['karmand-cold-galvanize-k-404-cg-pail-20kg', 'karmand-boiler-scale-preventif-k-301-bp', 'karmand-frp-tank-fabrication'];
     $('#hero').innerHTML = slidesData.map(function (h, i) {
       var p = prods.filter(function (x) { return x.slug === heroProd[i]; })[0] || prods[i] || prods[0];
-      return '<div class="slide' + (i ? '' : ' on') + '"><div class="pic">' + heroSlot() + '</div><div class="txt"><div class="eyebrow">' + esc(S.tagline) + '</div><h1>' + esc(h.title) + ' ' + esc(h.highlight) + '</h1><p>' + esc(h.text) + '</p><a class="btn" href="' + (p ? 'product.html?p=' + encodeURIComponent(p.slug) : 'catalog.html') + '">' + esc(h.cta) + '</a></div></div>';
+      var hTag = i === 0 ? 'h1' : 'h2 class="hero-title"';
+      var hClose = i === 0 ? 'h1' : 'h2';
+      return '<div class="slide' + (i ? '' : ' on') + '"><div class="pic">' + heroSlot() + '</div><div class="txt"><div class="eyebrow">' + esc(S.tagline) + '</div><' + hTag + '>' + esc(h.title) + ' ' + esc(h.highlight) + '</' + hClose + '><p>' + esc(h.text) + '</p><a class="btn" href="' + (p ? 'product.html?p=' + encodeURIComponent(p.slug) : 'catalog.html') + '">' + esc(h.cta) + '</a></div></div>';
     }).join('') + '<div class="bar">' + slidesData.map(function (_, i) { return '<button aria-label="Slide ' + (i + 1) + '"' + (i ? '' : ' class="on"') + '></button>'; }).join('') + '</div>';
     var si = 0, slides = $$('.slide'), dots = $$('.bar button');
     var go = function (n) { if (!slides.length) return; si = (n + slides.length) % slides.length; slides.forEach(function (s, i) { s.classList.toggle('on', i === si); dots[i].classList.toggle('on', i === si); }); };

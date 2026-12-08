@@ -228,10 +228,10 @@ ul{list-style:none}
 .slide.on{opacity:1}
 .slide .pic{position:absolute;inset:0}
 .slide .pic svg{width:100%;height:100%}
-.slide::after{content:"";position:absolute;inset:0;background:rgba(5,55,78,.45)}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,55,78,.52) 0%,rgba(5,55,78,.36) 62%,rgba(5,55,78,.64) 100%)}
 .slide .txt{position:relative;z-index:1;max-width:640px;padding:0 24px;color:#fff}
 .slide .eyebrow{color:#fff}
-.slide h1{font-size:44px;font-weight:300;line-height:1.15;margin:12px 0 14px}
+.slide h1,.slide .hero-title{font-size:44px;font-weight:300;line-height:1.15;margin:12px 0 14px}
 .slide p{margin-bottom:24px;opacity:.92}
 .slide .btn{background:#fff;color:var(--p1);border-color:#fff}
 .slide .btn:hover{background:var(--p8);border-color:var(--p8)}
@@ -240,7 +240,7 @@ ul{list-style:none}
 .bar button.on{background:var(--accent)}
 
 /* Tentang Kami: 2/3 text, 1/3 company profile preview slider */
-#tentang{scroll-margin-top:72px}
+#tentang{scroll-margin-top:72px;background:linear-gradient(180deg,#ffffff 0%,#f4fbfb 55%,var(--surface) 100%);border-top:3px solid var(--p5)}
 .about2{display:grid;grid-template-columns:2fr 1fr;gap:56px;align-items:stretch}
 .atext{display:flex;flex-direction:column;gap:22px}
 .atext .eyebrow{color:var(--p3);font-weight:600}
