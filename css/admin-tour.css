@@ -1,0 +1,224 @@
+/* Self-hosted Animated Admin Guided Tour — Round 2 Navy/Cyan Theme */
+.km-tour-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 9997;
+    background: transparent;
+    pointer-events: auto;
+}
+
+.km-tour-spotlight {
+    position: fixed;
+    z-index: 9998;
+    border-radius: 10px;
+    border: 2.5px solid #02cecb;
+    box-shadow:
+        0 0 0 9999px rgba(5, 55, 78, 0.62),
+        0 0 0 4px rgba(2, 206, 203, 0.35),
+        0 10px 30px rgba(5, 55, 78, 0.35);
+    pointer-events: none;
+    transition:
+        top 340ms cubic-bezier(0.22, 1, 0.36, 1),
+        left 340ms cubic-bezier(0.22, 1, 0.36, 1),
+        width 340ms cubic-bezier(0.22, 1, 0.36, 1),
+        height 340ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 220ms ease;
+    animation: kmTourPulse 2s ease-in-out infinite;
+}
+
+@keyframes kmTourPulse {
+    0%, 100% {
+        box-shadow:
+            0 0 0 9999px rgba(5, 55, 78, 0.62),
+            0 0 0 3px rgba(2, 206, 203, 0.35),
+            0 10px 28px rgba(5, 55, 78, 0.32);
+    }
+    50% {
+        box-shadow:
+            0 0 0 9999px rgba(5, 55, 78, 0.62),
+            0 0 0 9px rgba(2, 206, 203, 0.16),
+            0 12px 34px rgba(2, 206, 203, 0.28);
+    }
+}
+
+.km-tour-popover {
+    position: fixed;
+    z-index: 10000;
+    width: 340px;
+    max-width: calc(100vw - 24px);
+    background: #ffffff;
+    border: 1px solid #c0f3f2;
+    border-radius: 12px;
+    box-shadow: 0 20px 44px rgba(5, 55, 78, 0.28);
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+    color: #0f2933;
+    transition:
+        top 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        left 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 220ms ease,
+        transform 220ms ease;
+}
+
+.km-tour-head {
+    background: linear-gradient(135deg, #05374e 0%, #045d6d 100%);
+    color: #ffffff;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.km-tour-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #81e7e5;
+}
+
+.km-tour-close {
+    background: rgba(255, 255, 255, 0.14);
+    border: 0;
+    color: #ffffff;
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 160ms ease;
+}
+
+.km-tour-close:hover {
+    background: rgba(255, 255, 255, 0.28);
+}
+
+.km-tour-progress {
+    height: 3px;
+    background: #e0f9f8;
+    width: 100%;
+}
+
+.km-tour-progress-bar {
+    height: 100%;
+    background: #02cecb;
+    transition: width 300ms ease;
+}
+
+.km-tour-body {
+    padding: 14px 16px 12px;
+}
+
+.km-tour-title {
+    margin: 0 0 6px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #05374e;
+    line-height: 1.3;
+}
+
+.km-tour-text {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.55;
+    color: #425b66;
+}
+
+.km-tour-foot {
+    padding: 10px 16px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    border-top: 1px solid #edfaf9;
+}
+
+.km-tour-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.km-tour-btn {
+    border: 1px solid #d4ecec;
+    background: #ffffff;
+    color: #05374e;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 160ms ease;
+}
+
+.km-tour-btn:hover {
+    background: #edfaf9;
+    border-color: #03a8ac;
+}
+
+.km-tour-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.km-tour-btn-primary {
+    background: #05374e;
+    border-color: #05374e;
+    color: #ffffff;
+}
+
+.km-tour-btn-primary:hover {
+    background: #045d6d;
+    border-color: #045d6d;
+    color: #ffffff;
+}
+
+.km-tour-skip {
+    background: transparent;
+    border: 0;
+    color: #6e8791;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 4px 2px;
+}
+
+.km-tour-skip:hover {
+    color: #05374e;
+    text-decoration: underline;
+}
+
+/* Trigger button subtle animation */
+.km-tour-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #03a8ac !important;
+    color: #05374e !important;
+    background: #edfaf9 !important;
+    font-weight: 600 !important;
+    transition: all 200ms ease !important;
+}
+
+.km-tour-trigger:hover {
+    background: #05374e !important;
+    border-color: #05374e !important;
+    color: #ffffff !important;
+}
+
+@media (max-width: 640px) {
+    .km-tour-popover {
+        width: calc(100vw - 24px);
+    }
+    .km-tour-trigger .km-tour-trigger-lbl {
+        display: none;
+    }
+}
